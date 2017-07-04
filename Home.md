@@ -41,4 +41,8 @@ shutdown the client to release resource.
       `schema: Option[StructType],`  
       `providerName: String,`  
       `parameters: Map[String, String]): Source`  
-`}`
+`}`  
+* `def sourceSchema`  
+return source name and user specified schema
+* `def createSource`  
+construct a new streaming source using user provided schema and some configuration parameters(endpoint, accessKey, instanceId, etc.)
